@@ -1,5 +1,8 @@
 Nova Launcher
 
+
+# GO TO RELEASES FOR NEW VERSIONS!!!
+
 A desktop launcher for your Steam library on Linux and Windows, written in Rust with egui.
 
 Features
